@@ -1,7 +1,3 @@
-pandas
 numpy
+pandas
 matplotlib
-jupyter
-
-# 富邦新一代 API SDK（私人 whl，需向券商取得）
-# fubon-neo-sdk

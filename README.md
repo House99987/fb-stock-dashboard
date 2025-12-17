@@ -42,7 +42,7 @@
 
 本作品版專案刻意維持精簡，僅保留必要檔案：
 
-```text
+
 fb-stock-dashboard/
 ├─ fb_stock_dashboard.ipynb   # 主 Notebook（Cell 0–5：庫存 / 行情 / 資金 / 視覺化）
 ├─ README.md                  # 專案說明文件
@@ -55,7 +55,8 @@ fb-stock-dashboard/
 
 1. Clone this repository
 2. Install dependencies:
-   ```bash
+```bash
    pip install -r requirements.txt
-
----
+```
+3. Open fb_stock_dashboard.ipynb
+4. Run cells from top to bottom
