@@ -1,0 +1,23 @@
+# ---- Python / Jupyter ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ---- Virtual environment ----
+venv/
+.venv/
+
+# ---- Local databases ----
+*.db
+*.sqlite
+*.sqlite3
+
+# ---- Private config / secrets (formal version only) ----
+config/*.json
+secrets/*.json
+.env
+*.env
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
