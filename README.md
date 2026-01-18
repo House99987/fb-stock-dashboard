@@ -38,19 +38,6 @@
 
 ---
 
-## 專案結構
-
-本作品版專案刻意維持精簡，僅保留必要檔案：
-
-
-fb-stock-dashboard/
-├─ fb_stock_dashboard.ipynb   # 主 Notebook（Cell 0–5：庫存 / 行情 / 資金 / 視覺化）
-├─ README.md                  # 專案說明文件
-├─ requirements.txt           # Python 套件需求（作品集版）
-└─ .gitignore                 # 忽略 venv、憑證、本地 DB 等檔案
-
----
-
 ## How to Run (Portfolio Version)
 
 1. Clone this repository
